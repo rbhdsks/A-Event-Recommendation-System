@@ -1,0 +1,12 @@
+models/
+submissions/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.pkl
+*.parquet
+.env
+.venv/
+.vscode/
+data/
+data/data/
